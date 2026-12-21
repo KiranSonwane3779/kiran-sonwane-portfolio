@@ -11,19 +11,19 @@ export const skills: Record<string, string[]> = {
   Practices: ['SPA', 'Responsive design', 'Cross-browser', 'Performance', 'SEO', 'Agile']
 };
 export const jobs = [
-  { company: 'Knight Fintech Research', period: 'Nov 2023 – Present', city: 'Mumbai', points: ['Improved UX, increasing engagement by 20%', 'Built Angular and React Native apps', 'Integrated REST APIs and applied SEO best practices'] },
-  { company: 'CMSS', period: 'Jul 2022 – Nov 2023', city: 'Mumbai', points: ['Built scalable Angular UI components', 'Developed responsive and Ionic hybrid apps', 'Optimized API integrations and validations'] },
-  { company: 'Techchefz Digital', period: 'Jun 2021 – Jun 2022', city: 'Delhi', points: ['Developed user features and improved performance', 'Delivered responsive UI with API integration'] },
-  { company: 'Skill Hub IT Solutions', period: 'Jun 2020 – Apr 2021', city: 'Aurangabad', points: ['Built dynamic Angular features', 'Integrated REST and GraphQL APIs', 'Implemented authentication systems'] }
+  { company: 'Knight Fintech Research', period: 'Nov 2023 – Present', city: 'Mumbai', points: ['Built and enhanced customer-facing Angular web applications and React Native mobile experiences for fintech products.', 'Improved key user journeys through UI refinements, contributing to a 20% increase in engagement.', 'Integrated REST APIs into responsive interfaces and applied SEO best practices across web experiences.'] },
+  { company: 'CMSS', period: 'Jul 2022 – Nov 2023', city: 'Mumbai', points: ['Developed reusable Angular UI components to support consistent, maintainable feature delivery.', 'Built responsive web interfaces and Ionic hybrid app experiences for different screen sizes.', 'Improved API integration and frontend validation flows to support reliable data entry.'] },
+  { company: 'Techchefz Digital', period: 'Jun 2021 – Jun 2022', city: 'Delhi', points: ['Delivered user-facing frontend features, translating product needs into clear, responsive interfaces.', 'Improved application performance and usability through focused frontend refinements.', 'Integrated APIs to bring application data into customer workflows.'] },
+  { company: 'Skill Hub IT Solutions', period: 'Jun 2020 – Apr 2021', city: 'Aurangabad', points: ['Built dynamic Angular features and reusable interface components for web applications.', 'Integrated REST and GraphQL services to display backend data in application views.', 'Implemented authentication flows that supported secure access through the UI.'] }
 ];
 export const projects = [
-  { title: 'LOS Revamp', text: 'Revamped the loan origination experience with streamlined workflows and an updated interface.' },
-  { title: 'Auth Revamp', text: 'Updated authentication flows and improved the user access experience.' },
-  { title: 'Credit Line on UPI', text: 'Integrated credit line payments into UPI journeys for a smoother checkout experience.' },
-  { title: 'LOS', text: 'Loan origination system supporting digital loan applications and processing workflows.' },
-  { title: 'LMS', text: 'Loan management system for tracking and servicing loan accounts.' },
-  { title: 'Sales Dashboard', text: 'Improved data visualization and reduced load time by 30%. Built with Angular and REST APIs.' },
-  { title: 'Lending Platform', text: 'Scalable modules and secure API integrations for financial services.' },
-  { title: 'IndusInd Bank Portal', text: 'Responsive banking interface.' },
-  { title: 'Royal Enfield Campaigns', text: 'High-performance campaign websites.' }
+  { title: 'LOS Revamp', text: 'Reworked loan origination screens into a clearer, step-by-step application journey. Focused on responsive layouts, reusable UI patterns, and validation feedback.' },
+  { title: 'Auth Revamp', text: 'Refined authentication screens with clear form validation and actionable feedback. Simplified the sign-in experience across common access states.' },
+  { title: 'Credit Line on UPI', text: 'Created customer-facing UI for using a credit line during UPI payment flows. Emphasized clear payment details, confirmation steps, and transaction feedback.' },
+  { title: 'LOS', text: 'Developed frontend screens for loan origination, from application details to review and processing states. Structured forms and status information to make complex workflows easier to follow.' },
+  { title: 'LMS', text: 'Built interface views for loan servicing and account tracking. Organized key account information and servicing actions into clear, consistent workflows.' },
+  { title: 'Sales Dashboard', text: 'Built an Angular dashboard with REST API integration to present business data in clear summary and visualization views. Improved load time by 30%, helping users reach key information sooner.' },
+  { title: 'Lending Platform', text: 'Developed scalable frontend modules for financial services, with secure API integrations and responsive user experiences across lending workflows.' },
+  { title: 'IndusInd Bank Portal', text: 'Delivered a responsive banking interface with clear navigation and consistent layouts across screen sizes, making key customer journeys easier to access.' },
+  { title: 'Royal Enfield Campaigns', text: 'Built high-performance campaign websites that present brand and promotional content across devices, with responsive layouts and attention to page speed.' }
 ];
