@@ -1,0 +1,81 @@
+<div class="progress" [style.transform]="'scaleX(' + progress() + ')'"></div>
+<header>
+  <button class="logo" (click)="go('about')">Kiran Sonwane</button>
+  <button class="burger" (click)="menu.set(!menu())" [attr.aria-expanded]="menu()">Menu</button>
+  <nav [class.open]="menu()">
+    @for (l of links; track l) { <button (click)="go(l)">{{ l }}</button> }
+  </nav>
+</header>
+
+<main>
+  <section id="about" class="hero">
+    <div class="intro">
+      <h1>Kiran<br>Sonwane</h1>
+      <p class="role">Senior Frontend Developer in Mumbai</p>
+      <p>6+ years building scalable web applications with Angular, React and modern JavaScript.</p>
+      <div class="actions">
+        <button class="btn" (click)="go('projects')">View projects</button>
+        <a class="btn ghost" [href]="profile.resume" download>Download resume</a>
+      </div>
+    </div>
+    <div class="board">
+      <div class="stat"><strong>30%</strong><span>faster load time on a sales dashboard</span></div>
+      <div class="stat"><strong>20%</strong><span>more engagement from UX improvements</span></div>
+      <div class="bars" aria-hidden="true">
+        @for (h of [35, 52, 44, 68, 60, 82, 96]; track $index) {
+          <i [style.height.%]="h" [style.animation-delay.ms]="$index * 110"></i>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" appReveal>
+    <h2>Skills</h2>
+    <div class="tabs">
+      @for (g of groups; track g) {
+        <button [class.active]="group() === g" (click)="group.set(g)">{{ g }}</button>
+      }
+    </div>
+    <ul class="chips">
+      @for (s of skills[group()]; track s) { <li [style.animation-delay.ms]="$index * 60">{{ s }}</li> }
+    </ul>
+  </section>
+
+  <section id="experience" appReveal>
+    <h2>Experience</h2>
+    <div class="experience">
+      <div class="companies">
+        @for (j of jobs; track j.company) {
+          <button [class.active]="job() === $index" (click)="job.set($index)">{{ j.company }}<small>{{ j.period }}</small></button>
+        }
+      </div>
+      @for (j of [jobs[job()]]; track j.company) {
+        <article class="detail">
+          <h3>Frontend Developer</h3>
+          <p>{{ j.company }}, {{ j.city }}</p>
+          <ul>@for (p of j.points; track p) { <li>{{ p }}</li> }</ul>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section id="projects" appReveal>
+    <h2>Projects</h2>
+    <div class="projects">
+      @for (p of projects; track p.title) {
+        <article><h3>{{ p.title }}</h3><p>{{ p.text }}</p></article>
+      }
+    </div>
+  </section>
+
+  <section id="contact" class="contact" appReveal>
+    <h2>Let’s work together</h2>
+    <p>Have a role or a project in mind? Send me a message.</p>
+    <div class="actions">
+      <a class="btn" [href]="'mailto:' + profile.email">Email me</a>
+      <a class="btn ghost" [href]="'tel:' + profile.phone">Call {{ profile.phone }}</a>
+      <a class="btn ghost" [href]="profile.linkedin" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+</main>
+<footer>B.Sc. (Information Technology), Deogiri College, 2021</footer>

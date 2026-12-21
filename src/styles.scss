@@ -1,0 +1,15 @@
+:root { color-scheme: light; --bg: #f5f7ff; --surface: #fff; --surface-raised: #eef1fc; --ink: #14183a; --muted: #545a7d; --blue: #2f46e0; --amber: #ffb224; --line: #dde1f5; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { min-width: 320px; background: var(--bg); }
+body { min-width: 320px; background: var(--bg); color: var(--ink); font: 400 1.05rem/1.65 'DM Sans', sans-serif; }
+h1, h2, h3 { font-family: 'Bricolage Grotesque', sans-serif; line-height: 1.1; }
+button, a { font: inherit; color: inherit; cursor: pointer; }
+button { background: none; border: 0; }
+::selection { background: var(--amber); color: var(--bg); }
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+.reveal { opacity: 0; transform: translateY(32px); transition: opacity .7s, transform .7s; }
+.reveal.shown { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}
